@@ -1,0 +1,10 @@
+# Archivos de configuración de Visual Studio
+.vs/
+*.user
+*.suo
+*.vsidx
+*.vscode/
+
+# Archivos binarios/compilados
+bin/
+obj/
